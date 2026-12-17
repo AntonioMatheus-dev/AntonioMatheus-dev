@@ -29,6 +29,11 @@ I’m passionate about learning, solving real-world problems, and turning ideas 
 
 ---
 
+<p align="center">
+  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Coding RPG" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=AntonioMatheus-dev&type=treemap&shape=tall&theme=pixel" width="49%" alt="Linguagens" />
+</p>
+
 ## 🌐 Where to find me
 
 <p align="left">
