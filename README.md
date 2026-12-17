@@ -17,23 +17,22 @@ I’m passionate about learning, solving real-world problems, and turning ideas 
 </p>
 
 <p align="center">
-  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=AntonioMatheus-dev&theme=pixel" width="100%" alt="Coding RPG" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Coding RPG" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=AntonioMatheus-dev&view=party&theme=pixel" width="49%" alt="Party na fogueira" />
 </p>
 
 <p align="center">
-  <img src="https://gh-stats-ruddy.vercel.app/api/stats?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Stats gerais" />
-  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=AntonioMatheus-dev&type=treemap&theme=pixel" width="49%" alt="Linguagens · treemap" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=AntonioMatheus-dev&type=donut&theme=pixel" width="100%" alt="Linguagens · rosca" />
 </p>
 
 <p align="center">
   <img src="https://gh-stats-ruddy.vercel.app/api/heatmap?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Heatmap de contribuições" />
-  <img src="https://gh-stats-ruddy.vercel.app/api/activity?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Últimos 12 meses" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/stats?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Stats gerais" />
 </p>
 
 <p align="center">
   <img src="https://gh-stats-ruddy.vercel.app/api/stack?user=AntonioMatheus-dev&marquee=1&items=java,spring,python,javascript,typescript,react,docker,git,linux&theme=pixel" width="100%" alt="Tech Stack · carrossel infinito" />
 </p>
-
 ---
 
 ## 🌐 Where to find me
