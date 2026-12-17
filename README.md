@@ -12,27 +12,29 @@ I’m passionate about learning, solving real-world problems, and turning ideas 
 
 
 <h2 align="center">⚡ GitHub Analytics</h2>
-
-<div align="center">
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AntonioMatheus-dev&theme=github_dark" />
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AntonioMatheus-dev&theme=github_dark" />
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AntonioMatheus-dev&theme=github_dark&utcOffset=-3" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AntonioMatheus-dev&theme=github_dark" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=AntonioMatheus-dev&hide_border=false&locale=pt_BR&background=0D1117&border=39FF14&stroke=238636&ring=39FF14&fire=00FF7F&currStreakNum=39FF14&sideNums=39FF14&currStreakLabel=00FF7F&sideLabels=00FF7F&dates=B7FFCC" />
-
-</div>
-
----
+<p align="center">
+  <img src="https://gh-stats-ruddy.vercel.app/api/stack?user=AntonioMatheus-dev&marquee=1&items=java,spring,python,javascript,typescript,react,docker,git,linux&theme=pixel" width="100%" alt="Tech Stack · carrossel infinito" />
+</p>
 
 <p align="center">
-  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Coding RPG" />
-  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=AntonioMatheus-dev&type=treemap&shape=tall&theme=pixel" width="49%" alt="Linguagens" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=AntonioMatheus-dev&theme=pixel" width="100%" alt="Coding RPG" />
 </p>
+
+<p align="center">
+  <img src="https://gh-stats-ruddy.vercel.app/api/stats?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Stats gerais" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=AntonioMatheus-dev&type=treemap&theme=pixel" width="49%" alt="Linguagens · treemap" />
+</p>
+
+<p align="center">
+  <img src="https://gh-stats-ruddy.vercel.app/api/heatmap?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Heatmap de contribuições" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/activity?user=AntonioMatheus-dev&theme=pixel" width="49%" alt="Últimos 12 meses" />
+</p>
+
+<p align="center">
+  <img src="https://gh-stats-ruddy.vercel.app/api/stack?user=AntonioMatheus-dev&marquee=1&items=java,spring,python,javascript,typescript,react,docker,git,linux&theme=pixel" width="100%" alt="Tech Stack · carrossel infinito" />
+</p>
+
+---
 
 ## 🌐 Where to find me
 
