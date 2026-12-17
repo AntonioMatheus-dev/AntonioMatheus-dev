@@ -9,6 +9,19 @@ Throughout my journey, I have built web projects, developed mobile apps, and tra
 
 I’m passionate about learning, solving real-world problems, and turning ideas into practical digital solutions.
 .
+<p align="left">
+  <a href="https://www.linkedin.com/in/antonio-matheus-pereira/">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://wa.me/86981726966">
+    <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  
+  </a>
+  <a href="mailto:antoniomatheuspereiradelima@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 
 <h2 align="center">⚡ GitHub Analytics</h2>
@@ -33,20 +46,6 @@ I’m passionate about learning, solving real-world problems, and turning ideas 
 <p align="center">
   <img src="https://gh-stats-ruddy.vercel.app/api/stack?user=AntonioMatheus-dev&marquee=1&items=java,spring,python,javascript,typescript,react,docker,git,linux&theme=pixel" width="100%" alt="Tech Stack · carrossel infinito" />
 </p>
----
-
-## 🌐 Where to find me
-
-<p align="left">
-  <a href="https://github.com/AntonioMatheus-dev">
-    <img src="https://img.shields.io/badge/GitHub-AntonioMatheus-dev181717?style=for-the-badge&logo=github" />
-  </a>
-  <br>
-  <a href="https://www.instagram.com/matheuz.dev/">
-    <img src="https://img.shields.io/badge/Instagram-@matheus.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
 
 ---
 
